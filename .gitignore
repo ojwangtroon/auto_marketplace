@@ -17,3 +17,40 @@ __pycache__/
 
 # Docker Build Logs
 *.log
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables & Secrets (CRITICAL)
+.env
+.env.local
+*.pem
+
+# Local Databases & Celery Results
+*.sqlite
+*.sqlite3
+celerydb.sqlite
+celeryresults.sqlite
+
+# Redis Compiled Binaries & Local Source (if downloaded locally)
+redis-stable/
+redis-stable.tar.gz
+*.rdb
+*.aof
+
+# IDE / Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS System Files
+.DS_Store
