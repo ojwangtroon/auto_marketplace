@@ -16,4 +16,7 @@ fastapi
 sqlalchemy
 sqlalchemy
 sqlalchemy
-protobuf
+protobufredis
+celery
+fastapi
+uvicorn
